@@ -1,0 +1,631 @@
+{
+ "updated": "2026-11-10T06:57:02+00:00",
+ "author": "Santosh Tanugula",
+ "count": 78,
+ "posts": [
+  {
+   "slug": "2026-11-09-the-envelope",
+   "date": "2026-11-09",
+   "title": "The envelope",
+   "excerpt": "My first hike letter came in a 100 gsm envelope. Crisp paper, big envelope, like a marriage invitation.",
+   "text": "My first hike letter came in a 100 gsm envelope. Crisp paper, big envelope, like a marriage invitation.\n\nIt was not a marriage invitation.\n\nIn August I wrote about my first appraisal. My team lead gave me a 5. The project manager made it a 4. The practice lead made it a 3, because of the bell curve.\n\nThis is the sequel. The envelope.\n\nA 3 on the curve meant a single-digit hike, on a base of ₹19,000. Do the maths: even 9%, the very top of single digits, is ₹1,710.\n\nThat was a round-trip AC bus home for a festival. I could see the money evaporating as I opened the envelope.\n\nThe paper was heavier than the hike.\n\nHere's the part that hasn't changed. In 2026, the average hike in India came in at about 9%, by Aon's latest salary survey. For most people, the envelope still holds a single digit. It just arrives as a PDF now.\n\nThe same survey has attrition rising to 18% this year. Plenty of people decided not to wait for the next envelope.\n\nA few calls worth making before the next letter, not after it:\n* The number is decided long before the letter. The rating, the curve and the budget settle it. The letter only announces it.\n* Ask your manager early in the cycle what a top rating needs, in writing if you can. You can't argue with a curve after it has been drawn.\n* Look past the base. Variable pay, the band you're in, and when the next correction is due often matter more than the percentage.\n* Know what the market pays for your role. A single-digit hike is a fact. Whether it's fair is a comparison.\n\nThe envelope gets one moment. What you do before it arrives decides what's inside.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-11-06-everyone-above-me-had-a-buffer",
+   "date": "2026-11-06",
+   "title": "Everyone above me had a buffer",
+   "excerpt": "The first shock of my corporate life: I was asked to update a 10,000-line codebase. I was a mechanical engineer who'd been hired as a senior software engineer. I finished it in x hours.",
+   "text": "The first shock of my corporate life: I was asked to update a 10,000-line codebase. I was a mechanical engineer who'd been hired as a senior software engineer. I finished it in x hours.\n\nMy team lead was shocked. Here's why.\n\nThe ladder above me looked like this:\n* My team lead had given me 3x.\n* His target from the project manager was 4x. He was holding 1x as buffer.\n* The project manager's target was 6x. He was holding 2x.\n* The client stakeholder expected it to take 10x to 12x. She had set 6x as the target, with another 4x to 6x as buffer.\n\nEveryone above me had a buffer. Mine was zero. I hadn't learned that part of the job yet.\n\nIt still didn't go out in x. We waited another x before telling the client. Then my team lead took x to test it thoroughly, because he didn't trust me yet. Fair enough. I was the mechanical engineer.\n\nWhen the client heard, she lost her mind.\n\nI didn't fully understand what I was looking at back then. I do now. That ladder is the margin in IT services. Every layer's buffer is time someone pays for. Some operating-model changes squeezed it over the last decade. AI is going to upend it over the next few years, because when everyone can see that the work takes x, it gets very hard to bill 10x.\n\nIt will also open an arbitrage. The people who can do in x what used to be planned as 10x, and who know how to price it, are about to have a very good decade.\n\nIf you're early in your career: know where the buffers are. Your speed is somebody's margin.\n\nIf you price work for a living: start pricing the outcome, not the hours. The hours are about to become visible.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-11-05-if-you-re-worried-about-your-current-or-next-job-i-m-here-to",
+   "date": "2026-11-05",
+   "title": "If you're worried about your current or next job. I'm here to help. Just Ping…",
+   "excerpt": "If you're worried about your current or next job. I'm here to help. Just Ping me.",
+   "text": "If you're worried about your current or next job. I'm here to help. Just Ping me.\n\nPlease spread this far and wide for good karma. \n\nTo whomsoever this concerns - \n\nI am seeing a small but dangerous trendline develop and I think it's going to intensify further. \n\nGood people are losing jobs. At scale - Left right centre. Without any prior hint.\n\nBut the unfortunate thing is, people in general are fairly slow and fail at finding a  good next job. The process is broken. \n\nI know because I've helped hundreds (if not thousands) of people find their next job over the past decade. And I've seen the kind of mistakes that happen without guidance. Costly mistakes.\n\nFirstly, it'll be okay. We'll figure it out.\n\nSecondly, I am here to help. \n\nIf you're \n- worried,\n- confused\n- have doubts, \n- failing at some stage,\n- need help with referrals\nOr anything else\n\nLet's talk. Just ping me. \n\nThat's it.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-11-04-how-to-ask-for-a-referral",
+   "date": "2026-11-04",
+   "title": "How to ask for a referral",
+   "excerpt": "I've referred so many people into my company that it comes up as a joke in almost every monthly meeting.",
+   "text": "I've referred so many people into my company that it comes up as a joke in almost every monthly meeting.\n\nIn September I wrote about what reading thousands of referral requests a year taught me. This one is for the person on the other side, writing the request.\n\nA referral is a loan of someone's name. Ask the way you'd ask for a loan.\n\nWhat makes a request easy to say yes to:\n* Make it quick to read properly. One line on what you're genuinely good at, with one piece of proof: a result, a number, a project.\n* Name the room. A specific role and why you fit it beats \"any suitable opening\". \"Any\" tells the referrer you haven't done the reading, so they'll have to.\n* Make it honest. If the role is a stretch, say which part. A referrer can defend a stretch they knew about. They can't defend a surprise.\n* Accept \"not here\" as an answer. Quite often the honest answer to a request is a different kind of role, a different team, sometimes a different track entirely. That answer took someone twenty minutes. It's worth more than the referral you asked for.\n\nAnd if you get the referral, tell the person what happened. Even a rejection. Nobody likes lending money and never hearing about it again.\n\nThe people who get referred again and again aren't the ones with the best CVs. They're the ones who made it easy to put a name on them.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-11-03-ninety-days",
+   "date": "2026-11-03",
+   "title": "Ninety days",
+   "excerpt": "The longest relationship in Indian corporate life isn't with your company. It's the 90 days after you resign.",
+   "text": "The longest relationship in Indian corporate life isn't with your company. It's the 90 days after you resign.\n\nAt most large IT services firms, a 90-day notice period is the norm for experienced people. No central law sets it. Your contract does, and Indian courts have generally treated up to 90 days as reasonable.\n\nIt's also the only stretch of your career when your manager is suddenly very interested in your development.\n\nHere's what those 90 days do in practice. The company you're joining often won't wait three months. The one you're leaving wants a full handover. And somewhere in between, a counter-offer arrives.\n\nA few calls worth making before you resign, not after:\n* Read your notice clause before you start interviewing. Some contracts allow a buyout: you pay the salary for the days you skip. Know the number.\n* Tell the new company your real notice period in the first conversation. Ask early whether they'll wait, or cover a buyout. Some do.\n* Don't skip the counter-offer. Give your current company the chance to make one before you go. It's the conversation many people resign to avoid, and it's usually worth having.\n* Use the 90 days well. Write the handover you'd want to inherit. The people you leave behind become the references and the referrals of your next ten years.\n\nThe farewell cake is the only deliverable in those 90 days with a fixed date. Everything else is up to you.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-11-02-the-diwali-bonus-that-came-with-car-keys",
+   "date": "2026-11-02",
+   "title": "The Diwali bonus that came with car keys",
+   "excerpt": "In 2016, a Surat diamond merchant gave his employees 1,260 cars and 400 flats as a Diwali bonus.",
+   "text": "In 2016, a Surat diamond merchant gave his employees 1,260 cars and 400 flats as a Diwali bonus.\n\nSavji Dholakia's firm said it had picked 1,716 employees as the year's best performers. The bill came to about ₹51 crore. In 2018 it was 600 more cars.\n\nMost of us will get a box of dry fruits and a \"Wishing you and your family\" mail from HR. The box will be regifted by Bhai Dooj.\n\nSo what is a Diwali bonus actually owed?\n\nThere is a legal floor, and it's lower than most people think. Under the Payment of Bonus Act, most employees earning up to ₹21,000 a month are owed a bonus of at least 8.33% of salary, up to 20%. But the calculation caps salary at ₹7,000 a month, or the minimum wage if that's higher. For many people the legal minimum works out to about ₹7,000 for the whole year.\n\nAbove that salary ceiling, the law steps out. What's left is the \"variable pay\" line in your CTC, and that's a promise, not a guarantee.\n\nBefore this year's bonus mail lands:\n* Know what share of your CTC is variable, and what decides the payout: your rating, your team, or the company's year.\n* Ask what was actually paid out last year. The policy says 100%. The payout says the truth.\n* Negotiate the fixed part, not the bonus. A bonus rewards one year. A raise changes every year after it.\n\nThe Surat employees got their keys because their company decided they would. Nobody negotiated for a car.\n\nYour fixed pay is the only part you can negotiate before you sign. Everything else is a festival surprise.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-30-retired-out",
+   "date": "2026-10-30",
+   "title": "Retired out",
+   "excerpt": "In 2022, R Ashwin became the first batter in IPL history to retire himself out. He walked off mid-innings so a hitter could come in for the last overs.",
+   "text": "In 2022, R Ashwin became the first batter in IPL history to retire himself out. He walked off mid-innings so a hitter could come in for the last overs.\n\nCricket called it tactical. Commentators called it brave.\n\nCorporate India has done it for decades. We call it \"moving on to pursue other opportunities.\"\n\nThe difference is that Ashwin chose to walk. In the press release, nobody's quite sure who chose.\n\nAnd the replacement always comes in swinging. First all-hands, new org chart, a deck titled \"Our journey ahead.\"\n\nHere's the career call hidden in it. Ashwin didn't walk off because he was bad. He walked off because the game needed something he wasn't built for in those overs. Staying in to protect his score would have cost the team.\n\nMost of us are terrible at that. We stay in roles long after the game has changed, because walking off feels like failure.\n\nIt isn't. Knowing when your innings is done is a skill. Picking the moment yourself, before the press release picks it for you, is a bigger one.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-29-what-your-hike-hides",
+   "date": "2026-10-29",
+   "title": "What your hike hides",
+   "excerpt": "A 9.1% hike on ₹20 lakh. About ₹10,476 more a month in your bank.",
+   "text": "A 9.1% hike on ₹20 lakh. About ₹10,476 more a month in your bank.\n\nLast week's carousel took ₹20 lakh of CTC apart. This one does the same to the hike. 9.1% is Aon's projected average hike in India for 2026, so it's the number most of us will be quoting at home this year.\n\nWhere ₹1,82,000 of hike goes:\n* ₹35,311 goes to extra income tax. On this salary, the whole raise sits in the 20% slab, plus cess.\n* ₹20,972 goes into more PF and gratuity. Yours, but later.\n* ₹1,25,717 reaches your bank. That's a 7.8% raise in in-hand money, not 9.1%.\n\nThen prices. Retail inflation was 5.54% in September. Take that out and the real raise is about 2.2%.\n\nIf you're in tech consulting, where the projected hike is 6.8%, the real raise is about 0.3%. That's a rounding error with a nice letter.\n\nNone of this means the hike is meaningless. It means the hike is mostly keeping you where you were. The raise that actually compounds is the one in your skills: a new kind of work, a bigger problem, a better manager.\n\nSo when the letter arrives, ask two questions, not one:\n* What's the number?\n* What will I learn this year that I didn't know last year?\n\nThe first one buys groceries. The second one buys your next job.\n\nWorked example in the slides, with every assumption on the last page. Your structure will differ. The logic won't.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-28-to-the-class-of-2026-holding-an-offer-letter",
+   "date": "2026-10-28",
+   "title": "To the class of 2026, holding an offer letter",
+   "excerpt": "TCS onboarded 10,000 freshers between July and September. HCLTech took 6,136. Infosys is sticking to 20,000 for the year.",
+   "text": "TCS onboarded 10,000 freshers between July and September. HCLTech took 6,136. Infosys is sticking to 20,000 for the year.\n\nI've written about my own first offer letters: two of them before I'd earned a rupee, and a week of walking around like I'd won at life. This year that week is back for a lot of people.\n\nSo, to everyone in the class of 2026 holding a letter, here's the part nobody tells you in the induction hall.\n\nThe number on it is roughly the number your seniors got in the late 2000s. Starting salaries at the big IT firms have sat around ₹3-3.6 lakh for about fifteen years. A former Infosys CFO has called it exploitation of freshers. The letter is the same as the one your cousin got. The PG rent is not.\n\nThree things that matter more than that number:\n* The first letter is the same for everyone in your batch. The second one isn't. What you learn in the first two years decides the gap.\n* The exceptions pay roughly three times as much. Freshers in AI, cybersecurity and global capability centres are starting at ₹9-12 lakh. If you get to pick a project, pick the skill, not the client.\n* Enjoy the week of feeling rich. It comes once, and you should take it.\n\nI wrote this in August: numbers keep going up and the feeling keeps going down. Vision, hope, curiosity, learning and warmth beat the number. You'll need the money too. Just don't let the letter be the most exciting thing that happens to you this year.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-27-the-most-honest-self-appraisal-in-indian-cricket",
+   "date": "2026-10-27",
+   "title": "The most honest self-appraisal in Indian cricket",
+   "excerpt": "Ajinkya Rahane picked his all-time India Test XI over the weekend. He put himself at No. 5.",
+   "text": "Ajinkya Rahane picked his all-time India Test XI over the weekend. He put himself at No. 5.\n\nVirat Kohli didn't make it. Neither did Jasprit Bumrah.\n\nTo be fair, he had a rule: only players he'd played alongside. Kohli qualified. There just wasn't a middle-order slot left once Rahane had picked himself.\n\nOn the numbers, it's a brave call. Kohli finished with 9,230 Test runs at 46.85. Rahane with 5,077 at 38.46.\n\nIt's also the most familiar document in corporate India. Every appraisal cycle, lakhs of people fill in a self-appraisal and pick themselves at No. 5.\n\nWe're not alone. In a classic 1981 study, 93% of American drivers rated themselves above the median driver. At least 43% of them had to be wrong.\n\nA self-appraisal doesn't fail because you rate yourself high. It fails when the evidence doesn't match the rating, because the person reading it has the scorecard too.\n\nIf yours is due:\n* Lead with outcomes someone else can check: numbers, names, dates. Adjectives are your opinion. Numbers are evidence.\n* Name one thing you'd do differently. A review with no weak spot reads like an all-time XI with yourself at No. 5.\n* Put other people in your XI. Credit the ones who made your year possible. Managers notice who you pick.\n\nI once wrote about my first appraisal going from 5 to 4 to 3, and none of it was about my work. A rating isn't a verdict on your worth. But the self-appraisal is the one page you write yourself. Make it hard to argue with.\n\nRahane at least had a rule. Most self-appraisals don't.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-26-the-induction-hall-is-full-again",
+   "date": "2026-10-26",
+   "title": "The induction hall is full again",
+   "excerpt": "TCS hired 10,000 freshers between July and September. Its headcount grew by 4,258.",
+   "text": "TCS hired 10,000 freshers between July and September. Its headcount grew by 4,258.\n\nTake the freshers out, and the rest of TCS shrank by about 5,700 people in one quarter.\n\nThe other two big results this month tell a similar story:\n* Infosys added 4,480 people, to 332,542. It hired about 13,000 freshers in the first half and kept its target of 20,000 for the year, in the same results where it cut its revenue growth forecast to 1-2%. Less new money, more new joiners.\n* HCLTech added 6,450 people, its biggest quarter in 16 quarters. 6,136 of them were freshers.\n* Attrition is low everywhere: 12.7% at Infosys, 12.8% at HCLTech, 13.3% at TCS. People are staying, because the exit door is narrower than the entry door.\n\nThe induction hall is full again. The middle of the org chart is getting quieter.\n\nThe likely read: freshers are cheaper, trainable, and with AI tools a fresher can do more in year one than a fresher could five years ago. The pyramid is being rebuilt from the bottom, and the squeeze is in the middle.\n\nIf you're a fresher: the door is open again. Walk in, and learn faster than the batch next to you.\n\nIf you're 6 to 12 years in:\n* Be the person who turns new joiners into productive people quickly. Teams keep that person.\n* Get close to the work AI is changing on your account, before someone redesigns it around you.\n* If you want to switch, line up the next role before you resign. At 13% attrition, fewer seats open up.\n\nThe companies are saying who they want to hire. The quarterly results are the most honest job description in Indian IT.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-25-she-handed-back-the-title",
+   "date": "2026-10-25",
+   "title": "She handed back the title",
+   "excerpt": "Two weeks after she gave up the captaincy, Harmanpreet Kaur made 91 off 41 balls.",
+   "text": "Two weeks after she gave up the captaincy, Harmanpreet Kaur made 91 off 41 balls.\n\nShe stepped down as India captain on 6 October, after more than a decade in the job. The run included a World Cup and back-to-back Asian Games golds. She stayed on as a player. On 20 October in Raipur, against Zimbabwe, she made her first fifty since. India won by 92 runs and swept the series 3-0. One headline called it \"Thor mode\".\n\nCricket isn't an office. But the shape of this is familiar.\n\nIn most Indian offices, the only promotion anyone can see is the one where you stop doing the work and start managing the people who do it. At family functions, \"How many people report to you?\" arrives right after \"What's the package?\" 😛\n\nThe research isn't kind to that ladder:\n* A study of sales workers across 131 US firms (Benson, Li and Shue, 2019) found companies promote their best salespeople, and those same people tend to make weaker managers. The company loses its best seller and gains a manager nobody would have picked.\n* Gallup estimates managers account for at least 70% of the variance in how engaged a team is. A reluctant manager doesn't suffer alone. The whole team feels it.\n\nThe title and the work are two different things. Sometimes you have to hand one back to get the other.\n\nBefore you chase the next title, ask:\n* Do I want this work, or the title that comes with it?\n* What will I stop doing, and was that the part I was best at?\n* Is there a way up here that doesn't go through managing people? Ask before assuming there isn't.\n\nSome people are at their best with the armband on. Some are at their best with it off. Working out which one you are is a career call, not a demotion.\n\nHarmanpreet made hers at 37. Then she batted like someone who'd just put down a very heavy bag.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-10-24-what-your-ctc-hides",
+   "date": "2026-10-24",
+   "title": "What your CTC hides",
+   "excerpt": "₹20 lakh CTC. About ₹1.33 lakh a month in your bank.",
+   "text": "₹20 lakh CTC. About ₹1.33 lakh a month in your bank.\n\nLast week I wrote that CTC is a misleading number, mostly useful for parents quoting it in arranged marriages 😛 Here's what \"misleading\" means in rupees.\n\nA worked example: basic pay at 40% of CTC, new tax regime, FY2026-27.\n\nWhere ₹20 lakh goes before it reaches you:\n* ₹96,000 is your employer's PF share. It's inside your CTC, but it goes to your PF account, not your bank.\n* ₹38,462 is gratuity. Also inside your CTC. You see it only if you stay five years. A loyalty bonus that the offer letter counts on day one.\n* ₹96,000 is your own PF, deducted every month.\n* ₹1,64,432 is income tax, after the ₹75,000 standard deduction and 4% cess.\n* ₹2,500 is professional tax. Small, but it shows up every year like a distant relative.\n\nWhat lands: about ₹16 lakh a year. Roughly 80% of the headline.\n\nThe PF isn't lost. It's savings you didn't choose the timing of. It just doesn't pay this month's rent.\n\nBefore you compare two offers, ask three things:\n* How much of the CTC is variable, and how much of it was actually paid last year?\n* Is gratuity, insurance or a joining bonus sitting inside the headline number?\n* What is the monthly in-hand after tax?\n\nThen compare offers on in-hand pay, and on what you'll learn there. Not on the number your relatives repeat at weddings.\n\nYour company's structure will differ. The logic won't. Save the slides for your next offer letter.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-23-when-you-shouldn-t-switch-jobs",
+   "date": "2026-10-23",
+   "title": "When you shouldn't switch jobs",
+   "excerpt": "A mentee came to me wanting to switch jobs. Six sessions later, he stayed.",
+   "text": "A mentee came to me wanting to switch jobs. Six sessions later, he stayed.\n\nIt took us till session 4 to find the real problem. He wasn't unhappy with the company. He was unhappy with his specific role and responsibilities. He wanted more challenging, consulting-type work.\n\nBy session 6, he told me he had got a project that was exactly what he was looking for.\n\nThe clear choice was to stay and learn, instead of trying to convince the market with stretched stories.\n\nAnd the market isn't rewarding stretched stories right now:\n* Attrition fell to 16.2% in 2025, from 18.7% in 2023, almost back to pre-COVID levels (Aon).\n* The average salary hike projected for 2026 is 9.1%. Tech consulting is lower, around 6.8% (Aon).\n\nFewer people are moving, and the premium for moving is thinner than in the 2021-22 days.\n\nDon't switch when:\n* You're unhappy with a role, not the company. Ask for the work first.\n* You're running from one person. Your next manager might be the same person with a different laptop 😛\n* The only gain is a small jump in money.\n* You haven't had the honest conversation: \"Here's what I want next. Is it possible here?\"\n* You're tired, not stuck. A holiday fixes tired. A new job doesn't.\n\nDo switch when:\n* You've stopped learning for more than a year.\n* You've asked for the work, clearly, and the answer is no.\n* The role you want next simply doesn't exist where you are.\n\nMost bad switches aren't bad companies. They're people who couldn't yet say what they were moving towards, so they took the first exit with a bigger number on it.\n\nKnow what you're moving towards before you resign. Everyone writes the resignation email in their head on Monday mornings anyway. Send it only when you know the subject line 😃",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-10-20-three-of-the-four-biggest-openings-made-after-65",
+   "date": "2026-10-20",
+   "title": "Three of the four biggest openings, made after 65",
+   "excerpt": "Three of the four biggest opening days in Tamil cinema history belong to one man. He was 67, 74 and 75 when he made them.",
+   "text": "Three of the four biggest opening days in Tamil cinema history belong to one man. He was 67, 74 and 75 when he made them.\n\nJailer 2 released on Wednesday. Day one in India: ₹59.7 crore net, about 37 lakh people in theatres, and ₹127 crore worldwide (Koimoi, Sacnilk).\n\nThe all-time top four for Tamil films in India on opening day:\n* Coolie (2025): ₹65 crore. Rajinikanth, 74.\n* Leo (2023): ₹64.8 crore. Vijay, 49.\n* 2.0 (2018): ₹60.25 crore. Rajinikanth, 67.\n* Jailer 2 (2026): ₹59.7 crore. Rajinikanth, 75.\n\nBefore any of this he was a bus conductor in Bengaluru. His first film came out in 1975. That's 51 years of turning up.\n\nNow open LinkedIn on any given day. Someone is asking if it's too late to switch careers at 32. Someone is calling 40 the end of the road in tech. Somewhere a job ad still wants a \"young, dynamic team\".\n\nRajinikanth did the Jailer walk at 75. Most of us need a warm-up before the stairs.\n\nTwo things his run gets right that most careers get wrong:\n* He kept turning up through the flops. Baba flopped so badly in 2002 that he paid distributors back. He kept making films.\n* He stopped pretending to be 30. In Jailer he played a retired grandfather, and made his age the plot instead of the problem.\n\nMost of us won't open a film. But the lesson travels. Your best work doesn't have an age limit. It has a turning-up requirement.\n\nAge is a number. So is ₹59.7 crore. Only one of them is impressive 😎",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-16-the-tax-i-paid-was-my-first-ctc",
+   "date": "2026-10-16",
+   "title": "The tax I paid was my first CTC",
+   "excerpt": "My first CTC was ₹3 lakh, the same as lakhs of engineers who went into IT. Roughly ₹20k a month.",
+   "text": "My first CTC was ₹3 lakh, the same as lakhs of engineers who went into IT. Roughly ₹20k a month.\n\nAfter my MBA, the first salary was so high that the tax I paid that year was the same as my entire CTC in my first job.\n\nYou'd think that felt like winning. The biggest source of regret was something else: why did I wait three years after graduation to experience that kind of jump?\n\nI kept comparing my numbers with the people who made it sooner. Three years on a higher base makes the gap substantial. We ate biryanis on one table. We still do. But that gap remains.\n\nMy understanding of that gap is very different now.\n\nFirst, the numbers. Tax slabs punish you severely in India as you grow. Under the new regime, every rupee above ₹24 lakh a year is taxed at 30%, with a surcharge on top once you cross ₹50 lakh. CTC is a misleading number. Its main use is parents quoting it to each other in arranged marriages 😛\n\nSecond, the trade-offs. When earning is muted, something else in life accelerates. Stronger foundations. Better relationships. More control over your own time. It can be anything.\n\nIn fact, the very first session when I mentor someone is about balance across the areas of life, and about deciding the next career move while being 'cognizant' of the trade-offs.\n\nYears of FOMO, tax confusion and mentoring folks have taught me this: simplistic comparisons are just that. Simplistic. Don't take them too seriously.\n\nYou have no idea what their life is like compared to yours, holistically speaking. Even they don't fully know what their life is like. No, really.\n\nSo few of us pause to introspect these days.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-15-it-chapter-two",
+   "date": "2026-10-15",
+   "title": "IT, chapter two",
+   "excerpt": "In the 2000s, getting an IT job in India was a generational achievement. There were stages, ceremonies, and crowds in the thousands congratulating the youngsters who got in.",
+   "text": "In the 2000s, getting an IT job in India was a generational achievement. There were stages, ceremonies, and crowds in the thousands congratulating the youngsters who got in.\n\nBy the 2010s, it had become commonplace, as people learnt about other options.\n\nIn the 2020s, the choices are very specific. MAANG. Money. \"But is it AI-proof?\" 😛\n\nFor me, IT did something else. It made me realise I was not suited to individual-contributor developer roles. That realisation is what made me crack CAT and go for an MBA.\n\nAll said and done, IT has been the backbone of this country and its youth for 3-4 decades:\n* $315 billion in revenue and 5.95 million direct jobs this year (Nasscom).\n* 2,117 global capability centres employing 2.36 million people.\n\nSo what are millions of AI-skilled, very jugaadu Indians doing right now? Not all of us are building frontier models like Sarvam. But something is cooking:\n* Rural Indians are recording data in Indian languages for Microsoft and Google through Karya, at about 20x minimum wage, with royalties when that data is resold.\n* Teams in Tier-2 towns are writing the feedback that trains AI models. NextWealth alone has 5,000+ people across 11 centres.\n* Emergent, an Indian vibe-coding startup, says it crossed $100M in annual revenue run-rate within 8 months. 70% of its 6 million users had never written code. Whattt?\n* The government is renting out ~38,000 GPUs at around ₹65 an hour.\n* India had the most GenAI course enrolments on Coursera last year: 3.6 million.\n\nThe frontier labs have noticed. Anthropic is opening in Bengaluru. Google is building a $15 billion AI hub in Vizag. Microsoft has committed $17.5 billion.\n\nBut here's the part I find most interesting. This time, a lot of the customers will be Indian too. A record 55,200 startups were recognised last year, up 52%. AI has unlocked the entrepreneurial DNA in our youth. And with global uncertainty, the glamour is fading: US student visas to Indians fell 62% in last year's peak season.\n\nThe 2000s had ceremonies for an offer letter. The next decade might need them for a first customer.\n\nJugaad, plus AI skills, plus a billion people's problems to solve. We are going to squeeze the most out of AI, for the world and for ourselves.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-10-13-delegation-the-skill-nobody-teaches",
+   "date": "2026-10-13",
+   "title": "Delegation, the skill nobody teaches",
+   "excerpt": "Kunal Shah posted this on X, and it's been sitting in my head since.",
+   "text": "Kunal Shah posted this on X, and it's been sitting in my head since.\n\nHe's right, and it isn't really about assistants. It's about delegation. The one skill everyone needs and nobody teaches.\n\nMy earliest memory of it is from when I was 19. I co-founded multiple organisations in my undergrad college, and together they turned it into a thriving place. One of the key skills behind all of it was delegation.\n\nBut delegation alone doesn't work. It needs company:\n* A vision people actually want to be part of.\n* The oratory to inspire people toward that vision.\n* Warmth and humour, so you don't sound like a tyrant.\n\nI was blessed to recognise these in me at that age.\n\nThen there were phases in my career where \"they\" didn't need any of these. Death by a thousand cuts, like my manager said.\n\nMost of us got promoted for doing the work. Nobody ever promoted us for handing it over. So we hand it over badly. \"Just do it the way I would.\" Then we redo it at 11pm and tell ourselves it was faster.\n\nNow AI has handed every one of us a team. An agent for the inbox, the calendar, the research, the first draft. With AI at my disposal, that Achilles heel has been hit out of the park.\n\nThe briefs that work, for humans and for agents, are boring:\n* What outcome, not what steps.\n* By when.\n* What \"done\" looks like.\n* What they can decide without asking me.\n\nThe people who have delegated before will get 10x out of AI. The rest will type \"make this better\" and wonder why it didn't.\n\nLearn it on humans first. They give better feedback 😛",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-10-09-don-t-let-a-deepfake-interview-better-than-you",
+   "date": "2026-10-09",
+   "title": "Don't let a deepfake interview better than you",
+   "excerpt": "Last week Tavus, an AI video startup, said its avatar Griffin fooled 48% of people into thinking it was human on a one-minute call. Gartner says one in four job candidates could be fake by 2028.",
+   "text": "Last week Tavus, an AI video startup, said its avatar Griffin fooled 48% of people into thinking it was human on a one-minute call. Gartner says one in four job candidates could be fake by 2028.\n\nMy first reaction: great, now even the deepfakes are interviewing better than half the people I've mocked 😛\n\nBecause here's what my mock interviews keep showing me. The first minute proves almost nothing. Everyone is fluent for a minute. Minute four is where the real interview starts.\n\nThe weaknesses that show up, even in the most well-spoken people:\n* A beautiful two-minute answer to a question nobody asked.\n* Big stories with no numbers. \"We transformed the process.\" By how much? Silence.\n* \"Why this role?\" answered with \"it's a great company\".\n* The second \"why?\". Fine on the first follow-up, lost on the next.\n* Saying \"we\" so often the interviewer can't tell what you did.\n* Talking well, listening badly. Answering the question you prepared, not the one in front of you.\n\nNone of this shows up on a CV. You only find it by being interviewed by someone who isn't trying to be nice to you.\n\nOne person I worked with had a CV that read like a director's. The person who showed up for our first 45-minute mock was someone else entirely. He didn't accept it on the spot. Took him a day. Then he came back a sponge. We worked on presence, pacing, what to leave unsaid, session after session. He didn't miss a single conversion after that. A few offers later, he picked the one he was actually excited about.\n\nThat's what a mock interview is for. Not rehearsing answers. Finding the gap between the CV and the person, while it's still cheap to fix.\n\nSo, don't let a deepfake be better at interviews than you. Book the uncomfortable mock. Ask for brutal feedback. Be the best version of yourself in the room that actually matters.\n\nAt least the deepfake has an excuse. It's never been to an interview before 😃",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-30-antakshari-salary-math",
+   "date": "2026-09-30",
+   "title": "Antakshari salary math",
+   "excerpt": "Nobody taught me to negotiate. Antakshari on a long drive did.",
+   "text": "Nobody taught me to negotiate. Antakshari on a long drive did.\n\nTen hours to some cousin's wedding, the whole car split into two teams, and there was a boy in the back seat who had exactly four songs in him. But he never sang them. He would wait. He would let everyone else spend their good antaras early, watch the other team run dry on \"ma\", and only then drop his one perfect Kishore Kumar line and end the round. He looked lazy for most of the drive. He was just holding.\n\nI think about him every time someone tells me their salary number in the first five minutes of a conversation.\n\nWe are a people who will haggle for twenty minutes over a hundred rupees of vegetables, touch our foreheads to the sky, walk away twice — and then, in a job conversation, blurt out our expected CTC the moment we are asked, gratefully, like we have been let off a hook.\n\nThe auto-rickshaw meter runs the same way. The whole art is in who names the price first, and how long you can bear the silence after. My mother could outlast any vendor in Hyderabad by simply looking, mildly, at a tomato.\n\nSomewhere between the tomato and the offer letter, we forgot the tomato.\n\nThe boy in the back seat never lost. He also never had the most songs. He just had one, at the right time, after everyone else had emptied their pockets.\n\nI still stall on the \"ma\" round.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-27-seniority-buys-questions-not-answers",
+   "date": "2026-09-27",
+   "title": "Seniority buys questions, not answers",
+   "excerpt": "The most senior people I know are the least certain about what their job will look like in three years. The junior ones are the confident ones.",
+   "text": "The most senior people I know are the least certain about what their job will look like in three years. The junior ones are the confident ones.\n\nFor most of my career I assumed it went the other way. That experience was a ladder to certainty — climb long enough and you'd finally know. Twenty years in, the deal turns out to be the reverse.\n\nI've watched this across mentoring and consulting, again and again. The person two years into their career will tell you exactly where the industry is heading, which skill is safe, which one is dead, what to learn next. Clean, confident, a straight line drawn to 2029.\n\nThe person twenty years in goes quiet, then says some version of: \"I honestly don't know what half of what I do will still be worth in three years.\"\n\nI used to read that quiet as a warning sign. Losing the plot, out of touch, one restructure away from the buyout email. Today I read it as the opposite. The junior confidence isn't wisdom. It's a smaller map. You can be certain about a road when you've only seen one turn of it.\n\nThe senior person has watched three \"safe\" skills become worthless and two \"dead\" ones come roaring back. They've been sure before, and been wrong in expensive ways. So they hold more open questions now, not fewer. That is not the experience failing. That is the experience working.\n\nThe thing nobody warns you about a long career: it doesn't hand you answers. It hands you a much better sense of which questions are still open — and the nerve to sit with them instead of pretending you've closed them.\n\nI trust the quiet ones more than the certain ones now. Every single time.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-25-nike-recently-cut-1-400-jobs-mostly-in-tech-second-round-thi",
+   "date": "2026-09-25",
+   "title": "Nike recently cut 1,400 jobs, mostly in tech. Second round this year. The stock…",
+   "excerpt": "Nike recently cut 1,400 jobs, mostly in tech. Second round this year. The stock is down about a third over twelve months. And the book Shoe Dog turns ten this year. I gave it five stars.",
+   "text": "Nike recently cut 1,400 jobs, mostly in tech. Second round this year. The stock is down about a third over twelve months. And the book Shoe Dog turns ten this year. I gave it five stars.\n\nHere is the thing nobody warns senior people about. Job-search mode doesn't feel like sending out resumes. It feels like the day you fly out of a Tier-1 Indian airport — you are technically calm, but your whole schedule quietly reorganises itself around one event you cannot control.\n\nYou start adding buffers where there used to be none. The 5:30 meeting becomes a 5:15 exit because \"you never know.\" The calendar you spent a decade optimising for output turns into a calendar optimised for availability. You keep your phone face-up in meetings, which you have judged others for doing for fifteen years.\n\nAnd the strangest part — most people around a fresh layoff aren't the ones let go. They're the ones who watched. A whole floor of people who still have their jobs quietly updates their LinkedIn on a Friday evening, \"just in case.\" One email at 6am does more to a company's productivity than any reorg ever did.\n\nWhat I have noticed over the years is that the senior folks who move well aren't the ones who panic-apply. They're the ones who arrived early (like you arrive three hours early to the airport). The network is kept warm, the story kept ready, the number they'd walk for already worked out. Not because they were scared. \n\nNow the book. What a book!!\n\nShoe Dog is four hundred pages of a company that never once assumed the flight would wait. Borrowed money. Unpaid invoices. Shipments stuck in customs. Knight is evidently few steps ahead on every page of the story, because he has no choice.\n\nSo the same lesson is now being learned in both directions inside one building. The people leaving are relearning it this month. The company itself has been relearning it for about twelve months, in public, on a chart. \n\nSo now, the people sprinting are the ones who were sure the flight would wait for them. It didn't.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-24-someone-i-mentored-a-couple-of-years-ago-came-to-me-convince",
+   "date": "2026-09-24",
+   "title": "Someone I mentored a couple of years ago came to me convinced she was bad at…",
+   "excerpt": "Someone I mentored a couple of years ago came to me convinced she was bad at her job.",
+   "text": "Someone I mentored a couple of years ago came to me convinced she was bad at her job.\n\nSometimes she said that by indirectly praising me or my perspective. And most times referred to how her manager just shouted on her over a call.\n\nWe found her a different job, she was employee of the quarter and recently recommended for a promotion by her manager. Did she become a different person? She didn't. She was surrounded by people who treated her badly, and she had started to assume the friction was her fault.\n\nI think a lot of people carry that quiet verdict on themselves for years — I'm not sharp enough, everyone else gets it, I must be the problem. Most of the time you are not the problem. You are the one honest enough to say you can't see through it. And, that is not a weakness to fix. It's a feedback loop, no?\n\nGenZ seems pretty well attuned to dealing with such situations. I wonder where they get it from. And wish I had it too.\n\nI've heard and read so many stories of GenZ white collar employees refusing to accept the status quo around culture and treatment. They either put their foot down, or get the hell out of there, without wasting time.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-22-the-homework-the-teacher-couldn-t-do",
+   "date": "2026-09-22",
+   "title": "The homework the teacher couldn't do",
+   "excerpt": "Someone I mentored years ago came to me convinced he was bad at his job. He wasn't. He was surrounded by people who explained things badly, and he had started to assume the fog was his fault.",
+   "text": "Someone I mentored years ago came to me convinced he was bad at his job. He wasn't. He was surrounded by people who explained things badly, and he had started to assume the fog was his fault.\n\nI asked him one question. When you don't understand a spec, what do you do? He said he re-reads it, three or four times, until he feels stupid enough to stop asking.\n\nI told him to try the opposite. Next time something didn't make sense, go and explain it back to the person who wrote it, in his own words, and watch their face. If they nodded, he understood it. If they hesitated, THEY didn't understand it, and he'd just found the real problem.\n\nHe did it the next week. Turned out half the \"requirements\" nobody could build were things the author himself couldn't finish a sentence about.\n\nHe wasn't slow. He was the only one in the room checking whether the thing actually made sense.\n\nI think a lot of people carry that quiet verdict on themselves for years — I'm not sharp enough, everyone else gets it, I must be the problem. Most of the time you are not the fog. You are the one honest enough to say you can't see through it.\n\nThat is not a weakness to fix. It's the whole job, no?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-18-the-muscle-i-did-not-mean-to-build",
+   "date": "2026-09-18",
+   "title": "The muscle I did not mean to build",
+   "excerpt": "I have referred an absurd number of people into my company. It comes up as a joke in almost every monthly meeting.",
+   "text": "I have referred an absurd number of people into my company. It comes up as a joke in almost every monthly meeting.\n\nThe reasoning was never complicated. I am proud of what we have built. Anyone who joins is lucky, and so are we. So when someone asks, I take it seriously.\n\nThat turned out to be a much bigger commitment than I understood at the time.\n\nI now get thousands of referral requests a year. Which means the actual work is not the referring. It is the filtering — reading properly, working out what someone is genuinely good at, being honest with myself about whether this is the right room for them, and only then putting them into the pipeline.\n\nYou cannot do that carelessly at that volume. Your name is on every single one.\n\nWhat I did not anticipate is what all that reading quietly builds.\n\nSomewhere along the way it stopped being about my company. I found I could see, fairly quickly, what a person was actually for. And quite often the honest answer was: not here. A different kind of role. A different kind of team. Sometimes a completely different track from the one they had convinced themselves they wanted.\n\nSo now I say that instead. Even when it means the referral does not happen.\n\nThat is the muscle. Built entirely by accident, from doing one small thing carefully, at volume, for years.\n\nIt is also why I still review CVs for people who will never work with me. Not out of charity. Because I can now do in twenty minutes something that would otherwise cost them a year of guessing.\n\nIf you have somehow ended up able to tell someone where they actually stand, that is not a favour you are doing them.\n\nIt is the least you can do with it.",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-15-just-tell-me-what-to-do",
+   "date": "2026-09-15",
+   "title": "Just tell me what to do",
+   "excerpt": "The first person I ever managed volunteered for it.",
+   "text": "The first person I ever managed volunteered for it.\n\nI was organising my first college fest. A classmate walked up and said: I want to help you, but I don't know how. You just tell me what I should do and I'll do it.\n\nThere were plenty of us working on that fest. He was the first one who did not want to take decisions. He just wanted to contribute to the vision.\n\nI still love that guy for it.\n\nI want to believe he came forward because something about it inspired him, he wanted in, he genuinely did not know where to start, and so he handed over the one thing that is hardest to give away. Once the task was clear, he managed himself fully and only met me at the end of the day: tired, successful and beaming with pride.\n\nThe event turned out beautifully.\n\nThat year the principal gave us a few thousand rupees to organise Founder's Day. When it was over, we gave him money back. He told us it was the first time in the college's history that anyone had returned money after an event.\n\nThat moment set the tone for the next four to six years of how our college ran. Student driven. Frugal. Innovative. Collaborative. Impactful for thousands of people, on almost no budget.\n\nThe trade-off? I never was satisfied with how deep my friendships were inside my own class. They were great, but I wished I gave them more time and love. The other side? I made thousands of connections across seven batches — three above me, three below. mind = blown!!\n\nNot just me - the focus and vibe of the whole campus shifted. We did not need anti-ragging campaigns. Seniors and juniors were too busy building cars and drones.\n\nStanding at a vantage point while that happens to a place moves something permanent in you. I now rarely think \"we can't do this.\" I think about risk constantly. But nothing feels big enough to be impossible. I consider this a strength and I'm thankful for it.\n\nWhatever ability I have to build a vision, design the system under it, get hundreds of people to care, guide them, and actually enjoy all of it — it is rooted in that period.\n\nAnd it could have broken if that one person didn't say: just tell me what to do.\n\nBecause I was overwhelmed. I had too much at stake. Too many things to do perfectly. He saved the day.\n\nIf someone ever says that to you, understand what you are being handed. It is not obedience. It is trust, offered before there is any evidence you deserve it. Respect it and return it 10 fold. I did :)",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-09-2026-has-out-peformed-2025-on-layoffs",
+   "date": "2026-09-09",
+   "title": "2026 has 'out-peformed' 2025 on Layoffs :-/",
+   "excerpt": "2026 has 'out-peformed' 2025 on Layoffs :-/",
+   "text": "2026 has 'out-peformed' 2025 on Layoffs :-/ \n\n365 layoff events, 209,032 people, and we still have four months left.\n\nThat's about 850 a day.\n\n- Oracle: 30,000 roles. Biggest single cut of the year.\n\n- Nike: 1,400 people, most of them in technology. A shoe company cutting the ones who built its software.\n\n- Klarna: announced their AI could do the work of hundreds of support agents. Then quietly started rehiring. The CEO now says the complicated problems still need people.\n\nEvery automation announcement is a rehiring announcement in a trench coat. Some just take longer to take the coat off. I used to read these as cost-cutting. I don't anymore.\n\nMost of these companies aren't in trouble. Several of the biggest cuts this year came from businesses posting record profits. You don't cut 30,000 people because you can't afford them...... So it isn't cost. It's shape.\n\nThe work didn't disappear. The shape of it changed, and nobody told the person doing it until the shape was already gone.\n\nWhich makes \"is my job safe\" the wrong question. The one I'd ask: would my job survive being redescribed? If your role is a list of tasks, someone upstairs is already writing a shorter list. And there's a vendor in the building offering to write it for them.\n\nHowever, If your role is a problem only you understand well enough to keep solving as it changes — that's much harder to put on a slide. The reorg is never really about the money. The money is the reason on the memo.\n\nNobody in that room is counting heads. They're redrawing the map, then counting who's still on it.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-08-2026-has-out-laid-off-2025-365-layoff-events-209-032-people",
+   "date": "2026-09-08",
+   "title": "2026 has out-laid-off 2025. 365 layoff events, 209,032 people, and we still…",
+   "excerpt": "2026 has out-laid-off 2025. 365 layoff events, 209,032 people, and we still have four months left to pad the number.",
+   "text": "2026 has out-laid-off 2025. 365 layoff events, 209,032 people, and we still have four months left to pad the number.\n\nThat's about 850 a day. One every hundred seconds.\n\nOracle: 30,000 roles. Biggest single cut of the year.\n\nNike: 1,400 people, most of them in technology. A shoe company cutting the ones who built its software.\n\nKlarna: announced their AI could do the work of hundreds of support agents. Became the reference point in every AI-and-jobs argument for a year. Then quietly started rehiring. The CEO now says the complicated problems still need people.\n\nEvery automation announcement is a rehiring announcement in a trench coat. Some just take longer to take the coat off.\n\nI used to read these as cost-cutting. I don't anymore.\n\nMost of these companies aren't in trouble. Several of the biggest cuts this year came from businesses posting record profits. You don't cut 30,000 people because you can't afford them.\n\nSo it isn't cost. It's shape.\n\nThe work didn't disappear. The shape of it changed, and nobody told the person doing it until the shape was already gone.\n\nWhich makes \"is my job safe\" the wrong question.\n\nThe one I'd ask: would my job survive being redescribed?\n\nIf your role is a list of tasks, someone upstairs is already writing a shorter list. And there's a vendor in the building offering to write it for them.\n\nIf your role is a problem only you understand well enough to keep solving as it changes — that's much harder to put on a slide.\n\nThe reorg is never really about the money. The money is the reason on the memo.\n\nNobody in that room is counting heads. They're redrawing the map, then counting who's still on it.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-05-the-first-appraisal",
+   "date": "2026-09-05",
+   "title": "The first appraisal",
+   "excerpt": "My first appraisal. My team lead gave me a 5 out of 5.",
+   "text": "My first appraisal. My team lead gave me a 5 out of 5.\n\nHis manager made it a 4. Her practice lead made it a 3.\n\nNeither cut had anything to do with my work.\n\nThe manager was honest about it: \"You're young. If I give you a 5, I can't give one to someone who needs the promotion.\" The odd part is that I agreed with him.\n\nThe practice lead had simply used up her 4s. A quota. That was the whole reason.\n\nI took exactly one thing from that year: I stopped reading anyone's rating as a verdict on my worth.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-05-my-shadows",
+   "date": "2026-09-05",
+   "title": "My shadows",
+   "excerpt": "For many quarters, I called two of my juniors \"my shadows.\"\nI liked the word. It sounded warm. Mentor-ish.\nTook me years to hear what's actually sitting inside it: a shadow follows you. The word had already decided who was learning from who",
+   "text": "For many quarters, I called two of my juniors \"my shadows.\"\nI liked the word. It sounded warm. Mentor-ish.\nTook me years to hear what's actually sitting inside it: a shadow follows you. The word had already decided who was learning from whom.\n\nShadow 1.\nHe once picked up a stray piece of information from a casual conversation, the kind of thing the rest of us hear and forget by lunch. He ran it against the project plan. Came to me with three places it would hurt us and what to do about each.\nHe was right on all three.\nThis is a man who would NOT move his evening game of Valorant. Not for a deadline, not for an escalation, not for anything on fire. I used to find that childish and stubborn early on. Today I think it's the most sensible thing I have ever watched a professional do, setting healthy personal boundaries.\nHe is a good-hearted Moriarty; capable of establishing and pulling connections you don't even expect. Last I checked, he was playing the role I once played. With half my experience.\n\nShadow 2\nShe asked for a 15-minute catch-up to help her understand what was going on in the project. I was walking her through various nuances, threads, people dynamics, and, without meaning to, brought up the strain all of it was putting on me.\nShe leaned in. Asked me to keep going. \nTwo hours later I had been quietly given therapy by someone I was supposed to be mentoring. \nShe walked into the messiest rooms without flinching. She was full of ideas that were in no playbook. She is the reason I started writing again. I resisted, she pushed.\nShe is an old lady hidden inside a young person. Bringing decades of wisdom into conversations. Crazy.\n\nSo let's be honest about what happened here:\n- The org chart said I was mentoring them\n- I called them my shadows\n--->They were actually my blessing 🖖\n\nSomewhere in your reporting line, someone junior is quietly teaching someone senior how to work. Or how to live.\n\nGo find them. Elevate them!",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-05-for-many-quarters-i-referred-to-two-of-my-juniors-as-my-shad",
+   "date": "2026-09-05",
+   "title": "For many quarters I referred to two of my juniors as my shadows. Took me a…",
+   "excerpt": "For many quarters I referred to two of my juniors as my shadows. Took me a while to see the teaching had been going the other way the whole time.",
+   "text": "For many quarters I referred to two of my juniors as my shadows. Took me a while to see the teaching had been going the other way the whole time.\n\nOne of them wouldn't move his evening game for anything — no matter what work was on fire. I used to find that stubborn. Now I think it's the most sensible thing I ever watched anyone do. He listened harder than anyone in the room, and somehow held the whole roadmap in his head while doing it.\n\nThe other walked into the messiest situations without flinching. She is full of ideas that weren't in any playbook. She's the one who pushed me to start writing in the open — and the one I leaned on through a rough stretch I didn't talk about much.\n\nThe org chart said I was mentoring them --> I called them my shadows --> They were actually my blessing. 🖖",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-04-the-house-i-bought-to-end-an-argument",
+   "date": "2026-09-04",
+   "title": "The house I bought to end an argument",
+   "excerpt": "I bought my first house to make my relative stop bringing up real estate at every family function. It worked! He hasn't raised it since.",
+   "text": "I bought my first house to make my relative stop bringing up real estate at every family function. It worked! He hasn't raised it since.\n\nEverything else went badly. My savings at the time came to about a month's salary. I took hand loans from friends just to put the down payment together. The EMI landed at more than half my in-hand. I took my closest friends to lunch to announce it. Dead silence. Then howling laughter. Wrong locality, they said. I've always told people I prefer to live simply. This architectural marvel made sure I lived considerably more simply than planned. Apparently I made my relative happy, but not my wife - I got pwned. Best part: I don't live in it.\n\nSo here is what I'd tell anyone about to do the same thing.\n\nBuy your first home to live in it.  Nurture love for it, out of conviction, to build a community for decades, grow your children there, make new friends with similar medical and mental issues as you, and so on. \n\nDO NOT Buy because The Hindu had a full page Ad about it >>>> not because that's the next 'step' >>>> not because there is an Offer >>>> and definitely not because of FOMO\n\nBuy when you could put down half the cost yourself. Whether you actually do is a separate question — but until you could, you aren't ready. Keep every EMI you carry — the house, the car, the one a Flipkart sale talked you into — under 30 to 40 percent of what comes in each month.\n\nUntil then, \nlive with your parents. \nLive with friends. \nLive in a PG surrounded by uncles in lungis. \n\nNone of it is a step down. It's the thing that buys you a choice later and peace right now",
+   "reading_minutes": 2
+  },
+  {
+   "slug": "2026-09-04-ai-ceos-admit-trust-gap-don-t-slow-down",
+   "date": "2026-09-04",
+   "title": "AI CEOs admit trust gap, don't slow down",
+   "excerpt": "Two AI CEOs admitted this week that people don't trust their industry. Neither said they'd slow down.",
+   "text": "Two AI CEOs admitted this week that people don't trust their industry. Neither said they'd slow down.\n\nI've watched enough boardrooms to know that admitting a problem and being incentivised to fix it are two different things. Sometimes the apology is the fix — as far as the incentives are concerned.\n\nSo if you're figuring out how AI fits into your work, don't wait for the industry to make itself trustworthy. Plan around the gap, not around the apology.\n\nThe apology is sincere. It's just not a plan.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-03-hundreds-of-people-send-me-their-cvs-plenty-of-them-years-in",
+   "date": "2026-09-03",
+   "title": "Hundreds of People send me their CVs. Plenty of them, years into serious…",
+   "excerpt": "Hundreds of People send me their CVs. Plenty of them, years into serious careers, still list \"proficient in Excel, Word and PowerPoint.\"",
+   "text": "Hundreds of People send me their CVs. Plenty of them, years into serious careers, still list \"proficient in Excel, Word and PowerPoint.\"\n\nI know exactly where that line comes from. I wrote it on my own CV in third year of college — right under the objective that said I was a \"hardworking individual seeking to contribute to a dynamic organisation.\"\n\nThe easy read is that they're being naive. That's the wrong read.\n\nThe truer thing is that almost nobody ever tells you where you actually stand — what a strong CV looks like, what to drop, what the room is really scanning for. Some people got that coaching early. Most got nothing, and did their honest best with what they had.\n\nThe line isn't a mistake. It's a snapshot of exactly how much help someone was ever given.\n\nFor example: my CV was several pages long right after undergrad. My brother knocked me on the head and asked me not to be so arrogant and told me to bring it down to 2 pages.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-02-two-offer-letters",
+   "date": "2026-09-02",
+   "title": "Two offer letters",
+   "excerpt": "My first offer letter came from Cognizant. A few days later, one from Capgemini.",
+   "text": "My first offer letter came from Cognizant. A few days later, one from Capgemini.\n\nI was still finishing my under-grad. I hadn't earned a single rupee. And I felt richer than I have on most days since.\n\nFor about a week I walked around like I'd won at life.\n\nThe numbers kept going up after that. The feeling kept going down.\n\nOf course we need the money. But vision, curiosity, warmth — those beat numbers, and nobody tells you that at twenty-one.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-09-01-2x2-from-an-internship",
+   "date": "2026-09-01",
+   "title": "2x2 from an internship",
+   "excerpt": "During my internship someone asked me to plot an analysis on a 2x2 — impact against ease of implementation. I've been drawing that grid mentally ever since.",
+   "text": "During my internship someone asked me to plot an analysis on a 2x2 — impact against ease of implementation. I've been drawing that grid mentally ever since.\n\nNobody sat me down to teach me anything. It was just a task. Draw the boxes, put the ideas where they belong, see what floats to the top-left. Years later I still reach for it before almost anything else.\n\nSomething unexpeced happened as well. When a situation needed a grid that DID NOT EXIST YET, I created new ones. Over time, I noticed people around me rarely managed to do that. Thinking about systems, frameworks / reference frames, dynamic perspective changes, zooming out to see the macro, and so on .... started to emerge as rare skills that I somehow possessed. If I trace these back to their origin, I would say my time at MVSREC and the pressure to think about few thousand people, few hundred classrooms, dozens of events and companies is perhaps what led to the inception of this; I however might be wrong about it as well. But pretty damn sure, it wasn't from a lecture or lesson in a classroom. \n\nFunny how the things that stick aren't the ones anyone meant to teach you.\n\nWhat's your go-to framework?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-31-at-19-i-was-co-founding-student-organisations-and-leading-hu",
+   "date": "2026-08-31",
+   "title": "At 19 I was co-founding student organisations and leading hundreds of…",
+   "excerpt": "At 19 I was co-founding student organisations and leading hundreds of volunteers. At 19!! I did it for four years.",
+   "text": "At 19 I was co-founding student organisations and leading hundreds of volunteers. At 19!! I did it for four years.\n\nAnd, On my own CV, that's half a line, tucked in a corner somewhere near the bottom.\n\nHere's the thing. You spend a week writing your CV, exhausted, tired of every word. But, the person reading it gives it about eight seconds.\n\nAnd chronological order quietly buries your best stuff, just because it happened early.\n\nTwo things I've watched fix this, in a lot of CVs:\n\nFirst — you have to actually remember what you did. Most people forget the version of themselves who ran the room at 22.\n\nThen you have to be willing to be a little proud of it — enough to move it to the summary at the top, and say it out loud when someone asks \"so, tell me about yourself.\"\n\nThe 19-year-old who led hundreds of people is not a footnote. It's a core personality trait.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-29-someone-i-mentored-kept-sending-me-longer-and-longer-resumes",
+   "date": "2026-08-29",
+   "title": "Someone I mentored kept sending me longer and longer resumes. Version 6.…",
+   "excerpt": "Someone I mentored kept sending me longer and longer resumes. Version 6. Version 9. Each one more polished than the last.",
+   "text": "Someone I mentored kept sending me longer and longer resumes. Version 6. Version 9. Each one more polished than the last.\n\nAt some point I asked what she was actually scared would happen if she sent the short one.\n\nLong pause. \"That they'd see I don't have enough.\"\n\nThere it was. The resume was never the problem. The resume was where the fear went to hide.\n\nWe didn't touch the document after that. We talked about the two projects she was quietly proudest of and had left off both times, because they felt too small to count.\n\nThey were the best things on the page.\n\nThe polishing is almost never about the page.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-29-i-suck-at-asking-for-help-however-when-i-face-mentees-like-m",
+   "date": "2026-08-29",
+   "title": "I suck at asking for help! However, when I face mentees like me, it's revealing",
+   "excerpt": "I suck at asking for help! However, when I face mentees like me, it's revealing.",
+   "text": "I suck at asking for help! However, when I face mentees like me, it's revealing.\n\nTwo kinds of people ask for help: the ones who know they need it, and the ones who can't see that they do.\n\nThe first are easy. Open the whole time, thankful during, thankful after, still in touch years later.\n\nThe second challenge everything at every stage — and once it works out, quietly credit themselves for all of it. One person, after landing a great offer, argued with me about whether I'd mattered at all.\n\nFor a long time I thought the first group deserved more of my time. They were nicer to work with, and it felt earned.\n\nBut both were human. Both actually needed the help. The self-confident ones are just harder to reach — and no less deserving for it. We don't get to pick which kind of human walks in.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-28-job-interviews-in-2026-have-quietly-become-two-people-each-c",
+   "date": "2026-08-28",
+   "title": "Job interviews in 2026 have quietly become two people, each convinced the other…",
+   "excerpt": "Job interviews in 2026 have quietly become two people, each convinced the other is a bot, waiting for the first one to blink.",
+   "text": "Job interviews in 2026 have quietly become two people, each convinced the other is a bot, waiting for the first one to blink.\n\nThe candidate has an AI whispering answers into a second monitor. The company has an AI scoring those answers against a \"Match Score.\"\n\nSo the real conversation is now:\n\nHis AI: \"Tell me about a time you showed leadership.\"\nMy AI: \"Certainly. In Q3, I aligned stakeholders and drove impact.\"\nHis AI: \"Flagged. Too clean. Possibly synthetic.\"\nBoth humans: sitting very still, hoping the other doesn't notice they've stopped talking.\n\nCompanies are bringing back in-person rounds — not to test skill, but to confirm you exist.\n\nAnd then, after all that mutual suspicion, comes the most human touch of all: nobody follows up. The ghosting is now mutual, and I suspect partly automated. Two data centres, quietly deciding neither of us is worth the compute.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-23-i-gave-someone-brutally-honest-feedback-in-a-mock-interview",
+   "date": "2026-08-23",
+   "title": "I gave someone brutally honest feedback in a mock interview. He pushed back —…",
+   "excerpt": "I gave someone brutally honest feedback in a mock interview. He pushed back — told me he was far better than I was making him out to be. He was right. That wasn't the problem.",
+   "text": "I gave someone brutally honest feedback in a mock interview. He pushed back — told me he was far better than I was making him out to be. He was right. That wasn't the problem.\n\nStrong profile, real depth, high potential. Getting shortlisted everywhere, converting nowhere. So we sat for a first mock. Forty-five minutes in, I told him plainly: on paper you're excellent, in the room you're not landing. He was taken aback.\n\nAnd I agreed with him. Because the man I'd read on the CV and the man who showed up for those 45 minutes were two different people and only one of them was ever going to be in the interview room. He didn't accept it on the spot. Took him a day to sit with it. Then he came back a sponge. We discussed presence, pacing, what to leave unsaid. And session after session he soar. He didn't miss a single conversion after that, king! Then a few offers. Picked the one he was actually excited about.\n\nThe pushback was not a red flag, it just him being human. What told me he'd make it was what he did the next morning.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-21-zillow-euphemism-vs-the-truth-a-good-manager-owes-you",
+   "date": "2026-08-21",
+   "title": "Zillow euphemism vs the truth a good manager owes you",
+   "excerpt": "Zillow just cut over 500 people and called it \"a disciplined cost structure.\" Nobody's manager ever used those words in the actual exit conversation.",
+   "text": "Zillow just cut over 500 people and called it \"a disciplined cost structure.\" Nobody's manager ever used those words in the actual exit conversation.\n\nThat's the tell. The memo language and the room language never match and the gap is exactly where trust gets built or burned. \n\nThe best managers I've watched deliver bad news do one quiet thing: they translate the euphemism back into plain truth for the person in front of them. \"The role's gone. Not you. Here's what I'll say if anyone calls me about you.\" The worst ones read the memo out loud and hide behind it. I used to think protecting people from the hard version was kindness. It isn't. People can carry the truth. What they can't carry is being managed with a press release.\n\nThe euphemism protects the company. Someone still has to protect the person. \n\nBe Human!",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-20-my-first-ever-appraisal-my-team-lead-gave-me-a-5-out-of-5-th",
+   "date": "2026-08-20",
+   "title": "My first ever appraisal: my team lead gave me a 5 out of 5. The project manager…",
+   "excerpt": "My first ever appraisal: my team lead gave me a 5 out of 5. The project manager made it a 4 bcause a senior needed to be promoted so asked me adjust, said okay. Practice lead made it a 3 because 'bell curve' ???? LOL.",
+   "text": "My first ever appraisal: my team lead gave me a 5 out of 5. The project manager made it a 4 bcause a senior needed to be promoted so asked me adjust, said okay. Practice lead made it a 3 because 'bell curve' ???? LOL.\n\nNone of those two downgrades had anything to do with my work.\n\nThe project manager was honest about it. \"You're still very young. And if I give you a 5, I can't give a 5 to someone who's been working really hard and deserves a promotion this cycle.\" He still called me one of the best on the team. And the odd part — I agreed with him. I knew the other person. It felt fair.\n\nThen the practice lead cut it to 3. She'd used up her 4s Quota. hahaha - i didn't even know whether to laugh or cry. \n\nSee, I didn't really take examination marks seriously either, me and my friends usually studied hard mostly out of brotherhood and be able to help the rest of the class. But after the downgrades, my respect for evaluations tanked further. So, I stopped reading anyone's rating of me as a verdict on my worth. ✌️ \n\nYou do you, I do me.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-17-imagine-that-i-used-to-feel-sympathy-watching-my-father-s-ge",
+   "date": "2026-08-17",
+   "title": "Imagine that I used to feel sympathy watching my father's generation stay at…",
+   "excerpt": "Imagine that I used to feel sympathy watching my father's generation stay at one company for 30 years. What kind of laziness is that? I'd think. And during my MBA heard Alumni talk about the '24 month syndrome' and thought - well, fair - ma",
+   "text": "Imagine that I used to feel sympathy watching my father's generation stay at one company for 30 years. What kind of laziness is that? I'd think. And during my MBA heard Alumni talk about the '24 month syndrome' and thought - well, fair - man needs some change. Actually both were unrelated. First one was alignment, second one was Fomo. Let me explain.\n\nI am Eight years into one company myself now, I finally get what all that time was quietly enabling them with. Clarity, trust, relationships, clout, emotional investment, etc.\n\nThe person jumping every few months or years - is clearly growing - congratulations, that's a good number. But please audit the other stuff as well while you're at it.\n\nNobody applies for trust. You can't put \"systemic knowledge of how this place actually works\" on a CV. It doesn't transfer with a two-line intro on LinkedIn. It only shows up in the meeting where you say one sentence and the room nods, because everyone knows you know your shit.\n\nI grew into most of my roles the same way — not by applying, but because the trust was already there and the title caught up later. So boring journey, the laziness I imagined was actually a compounding curve I couldn't see - but now I can.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-16-awareness-about-company-culture-among-aspiring-applicants-is",
+   "date": "2026-08-16",
+   "title": "Awareness about company culture among aspiring applicants is often low, yet…",
+   "excerpt": "Awareness about company culture among aspiring applicants is often low, yet it's a crucial filter when you're planning your next career move.",
+   "text": "Awareness about company culture among aspiring applicants is often low, yet it's a crucial filter when you're planning your next career move. \n\nLook for transparent communication, demonstrated values, growth opportunities, recognition practices, and healthy work–life balance. \n\nPay attention to team dynamics and leadership accessibility during interviews—these signals reveal whether a company will support your growth and well‑being.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-13-quick-one-for-anyone-who-s-mentored-someone-what-was-the-mom",
+   "date": "2026-08-13",
+   "title": "Quick one for anyone who's mentored someone. What was the moment you knew it…",
+   "excerpt": "Quick one for anyone who's mentored someone. What was the moment you knew it had landed — that they'd stopped needing you?",
+   "text": "Quick one for anyone who's mentored someone. What was the moment you knew it had landed — that they'd stopped needing you?\n\nA) They turned down something that looked great on paper, and had a good reason\nB) They stopped apologising before they spoke in a meeting\nC) They asked me a sharper question than I'd have thought to ask\nD) They stopped checking with me first\n\nIf you've done this right, the answer is D. The whole job was to make yourself unnecessary.\n\nWhat was your moment?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-09-a-mentee-once-cried-on-a-call-with-me-not-the-only-one-the-s",
+   "date": "2026-08-09",
+   "title": "A mentee once cried on a call with me (not the only one). The sheer weight of…",
+   "excerpt": "A mentee once cried on a call with me (not the only one). The sheer weight of all the emotions one goes through during or before career transitions is just so high.",
+   "text": "A mentee once cried on a call with me (not the only one). The sheer weight of all the emotions one goes through during or before career transitions is just so high.\n\nSee, with all the AI in your corner now, you aren't short on 'information'. You can have a resume rewritten four ways, three \"optimised\" cover letters, and a tool telling you how else to be prepared for the interview. You have endless input, but zero contentment.\n\nThat's a gap the tools can't fill. They will always suggest another edit. They are built to. What they can't do is look at good-enough work and say \"well done, this is ready, go.\". But I can and do it very often.\n\nHalf of good mentoring these days isn't more advice. It's a human willing to say the thing the machine never will: \"you're ready for this'\".",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-07-my-first-job-offer-letter-came-from-cognizant-few-days-later",
+   "date": "2026-08-07",
+   "title": "My first job offer letter came from Cognizant. Few days later, one from…",
+   "excerpt": "My first job offer letter came from Cognizant. Few days later, one from Capgemini turned up too.",
+   "text": "My first job offer letter came from Cognizant. Few days later, one from Capgemini turned up too.\n\nI was still finishing my under-grad, hadn't earned a rupee, and felt richer than I have on most days since. Two letters. Both entry-level. Didn't matter, because for about a week I walked around like I'd won in life.\n\nFew things in career quite matched that feeling. Number keep going up and the feeling keeps going down. Perhaps there is more to careers than numbers? Of course we need the money. To me: vision, hope, excitement, curiosity, learning, warmth always beat numbers.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-04-microsoft-is-allegedly-offering-senior-employees-a-buyout-if",
+   "date": "2026-08-04",
+   "title": "Microsoft is allegedly offering senior employees a buyout if their age plus…",
+   "excerpt": "Microsoft is allegedly offering senior employees a buyout if their age plus tenure adds up to 70.",
+   "text": "Microsoft is allegedly offering senior employees a buyout if their age plus tenure adds up to 70.\n\nSomewhere a 45-year-old with 25 years is doing that math. \n\nSo this is voluntary retirement at FAANG. Dark comedy. \"voluntary retirement\" priced by a formula isn't a retirement program. It's a layoff with a better outfit and a warmer email. Because you don't need a formula to reward loyalty. However, you need one to trim people without saying \"trim.\"\n\nAnd the ones who take it are never the ones you'd expect. The person on the fence, the coasting cruiser — they stay, because the offer is scary. The strong one, the one already fielding calls, takes the cheque and lands somewhere better by Monday.\n\nLast I've heard of this was my uncles / aunts taking VRS from banks. This was when 'computers' automated most of banks' work. Computers that 'Microsoft' made. Now it's full circle. Can't help but just say *sigh*...",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-08-03-every-senior-person-i-ve-coached-and-said-i-m-focusing-on-im",
+   "date": "2026-08-03",
+   "title": "Every senior person I've coached and said \"I'm focusing on impact, not the…",
+   "excerpt": "Every senior person I've coached and said \"I'm focusing on impact, not the title\" meant one of two things.",
+   "text": "Every senior person I've coached and said \"I'm focusing on impact, not the title\" meant one of two things.\n\nHalf of them really meant it. They stopped keeping track of such things and made them calmer, sharper, and do the best work of their careers.\n\nThe other half were experiencing fear. The next level up looked like a place they might fail, and \"impact over title\" was the polite way to not find out.\n\nBoth say the exact same sentence. Same calm voice, same nod. I've never once been able to tell which is which from the sentence alone. Takes several discussions to unravel the truth.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-31-somewhere-in-thirties-my-observation-was-overall-ambition-go",
+   "date": "2026-07-31",
+   "title": "Somewhere in thirties, my observation was overall ambition got smaller",
+   "excerpt": "Somewhere in thirties, my observation was overall ambition got smaller.",
+   "text": "Somewhere in thirties, my observation was overall ambition got smaller.\n\nAt 25-30 we all wanted the bigger title, the bigger team, the bigger everything. I thought wanting less would feel like giving up.\n\nIt doesn't. It feels like putting down a bag we'd been carrying so long we forgot it was optional.\n\nIn my case, I still care about the work. I just stopped mistaking \"more\" for \"better.\" These days a quality 2 hours with my kids feels better than a career milestone ( that I'd spend the weekend on).\n\nClarity FTW!",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-28-monday-com-just-laid-off-630-people-20-of-its-workforce-to-b",
+   "date": "2026-07-28",
+   "title": "Monday.com just laid off 630 people — 20% of its workforce — to become an AI…",
+   "excerpt": "Monday.com just laid off 630 people — 20% of its workforce — to become an AI company.",
+   "text": "Monday.com just laid off 630 people — 20% of its workforce — to become an AI company.\n\nThe project management software eliminated the projects. And the managers. And the people. This is great dark humour.\n\nThese are the tools that were supposed to help us organise work better. Now they're the subject of their own incident report. A sprint called \"survive the AI pivot.\" Owner: TBD. Status: at risk.\n\nThe counter-intuitive flip here: the companies most threatened by AI aren't just the slow, legacy ones. It's the layer that sat between people and their work — the coordination software, the workflow tools, the \"we make teams productive\" category.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-26-a-key-thing-i-do-as-a-mentor-is-stop-answering-the-question",
+   "date": "2026-07-26",
+   "title": "A key thing I do as a mentor is stop answering the question",
+   "excerpt": "A key thing I do as a mentor is stop answering the question.",
+   "text": "A key thing I do as a mentor is stop answering the question.\n\nSomeone I mentored came to me at a career crossroads — two offers, two cities, two very different futures. They laid it all out and waited. I had an opinion. A clear one.\n\nI didn't give it.\n\nI asked several questions or gave context about how and why those offers are different and how life might be.\n\nThey went quiet for a moment. Then they told me what they liked. They just needed someone to stop providing an exit from the discomfort of knowing.\n\nThe most overrated thing in mentoring is the mentor's opinion.\n\nThe most underrated thing is the pause long enough for someone to hear their own.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-23-things-we-managers-says-in-a-1-1-and-what-they-actually-mean",
+   "date": "2026-07-23",
+   "title": "Things we managers says in a 1:1, and what they actually mean ;)",
+   "excerpt": "Things we managers says in a 1:1, and what they actually mean ;)",
+   "text": "Things we managers says in a 1:1, and what they actually mean ;)\n\n\"I want to give you more visibility.\" → There's a painful presentation and I'd like you to take the heat.\n\n\"You're ready for the next level.\" → The person above you just left and we need someone fast.\n\n\"I need you to own this.\" → I don't want to own this.\n\n\"Let's connect more regularly.\" → Something you did reached me second-hand and I'm nervous.\n\n\"I just want to make sure you're aligned.\" → You are not aligned.\n\nWhich one did I miss?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-21-thomson-reuters-just-announced-it-s-cutting-500-engineering",
+   "date": "2026-07-21",
+   "title": "Thomson Reuters just announced it's cutting 500 engineering jobs and expects to…",
+   "excerpt": "Thomson Reuters just announced it's cutting 500 engineering jobs and expects to refill roughly half of them with \"AI-native\" engineers within two years.",
+   "text": "Thomson Reuters just announced it's cutting 500 engineering jobs and expects to refill roughly half of them with \"AI-native\" engineers within two years.\n\nSo the official plan is: fire 500, wait 24 months, hire 250 cooler ones.\n\n\"AI-native\" is now doing the work that \"digital-native\" did in 2015, \"cloud-first\" did in 2018, and \"agile\" did in 2020. The label rotates. The underlying ask — be the person who can actually do the new thing, not just talk about it — doesn't.\n\nIf your job title has been safe for more than three years without changing how you work, that's probably the thing to sit with this Tuesday morning.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-19-the-best-thing-anyone-ever-said-to-me-as-a-mentor-wasn-t-adv",
+   "date": "2026-07-19",
+   "title": "The best thing anyone ever said to me as a mentor wasn't advice",
+   "excerpt": "The best thing anyone ever said to me as a mentor wasn't advice.",
+   "text": "The best thing anyone ever said to me as a mentor wasn't advice.\n\nIt was a reassuring message about what they already believed I was great at. \n\nNot \"what's the plan.\" Not \"have you thought about X.\" Just — nothing to worry about, you got it.\n\nI've spent 18 years watching people get stuck at the same junctions — the big role, the career change, the thing they can't quite start. And almost every time, the problem they describe isn't the real problem. It's the one that feels safe to say out loud.\n\nThe real problem is usually sitting one layer below, in the form of doubt, fear, hesitation.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-16-things-senior-leaders-say-in-meetings-and-what-they-actually",
+   "date": "2026-07-16",
+   "title": "Things senior leaders say in meetings, and what they actually mean",
+   "excerpt": "Things senior leaders say in meetings, and what they actually mean:",
+   "text": "Things senior leaders say in meetings, and what they actually mean:\n\n\"I want to make sure we're all aligned.\" → I disagree, but I need you to figure that out yourself.\n\n\"Let's not boil the ocean.\" → Scope this down. Significantly. Like, right now.\n\n\"Do we have the bandwidth for this?\" → We're not doing this.\n\n\"Good energy in this room.\" → The meeting was a disaster and we both know it.\n\n\"I'd love your thinking on this.\" → Write the first draft, please.\n\n\"Let's get the right people in the room.\" → The wrong people are currently in this room.\n\n\"We should pressure-test this.\" → I don't believe the numbers.\n\nWhich one did I miss?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-13-the-most-revealing-interview-question-isn-t-the-one-you-ask",
+   "date": "2026-07-13",
+   "title": "The most revealing interview question isn't the one you ask the candidate",
+   "excerpt": "The most revealing interview question isn't the one you ask the candidate.",
+   "text": "The most revealing interview question isn't the one you ask the candidate.\n\nIt's the one they don't ask you.\n\nI've noticed: the people who walk out without a single question about the team, the failure modes of the role, or what success actually looks like in year one — they almost always struggle to settle in.\n\nNot because they weren't smart enough. Because they were optimising to get the job, not to understand it.\n\nTHESE questions NEED NOT come from a list. They come from someone who's thought about what they're actually walking into.\n\nPreparing your answers matters. Preparing your questions matters more.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-12-for-years-when-someone-came-to-me-stuck-at-a-crossroads-i-d",
+   "date": "2026-07-12",
+   "title": "For years, when someone came to me stuck at a crossroads, I'd try to answer…",
+   "excerpt": "For years, when someone came to me stuck at a crossroads, I'd try to answer their question.",
+   "text": "For years, when someone came to me stuck at a crossroads, I'd try to answer their question.\n\nThen I noticed something: the people who moved forward weren't the ones I gave the best answer to. They were the ones I'd asked the right question back to.\n\nThere's a version of mentoring that's mostly the mentor talking. It feels helpful. It looks like experience being shared. But a lot of the time, it's just the mentor enjoying the sound of their own clarity.\n\nThe shift that changed how I do this — after about a decade of getting it wrong — was realising that the person in front of you usually knows what they need to do. They just haven't said it out loud yet. Your job is to create the space where they can hear themselves think.\n\nThe best session I ever had with someone ended with them saying, \"I think I already knew this.\" That used to feel like a failure. Now it feels like the whole point.\n\nWhat's the best question someone ever asked you — the one that made you figure something out yourself?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-09-things-consultants-say-and-what-they-actually-mean",
+   "date": "2026-07-09",
+   "title": "Things consultants say, and what they actually mean",
+   "excerpt": "Things consultants say, and what they actually mean:",
+   "text": "Things consultants say, and what they actually mean:\n\n\"Let's take this offline.\" → I have no idea either, but not in front of them.\n\n\"We need to align stakeholders.\" → Someone important disagrees and we're scared to say who.\n\n\"This is a great problem to have.\" → This is a terrible problem. We are in trouble.\n\n\"Let's park that for now.\" → It's gone. Nobody is parking anything.\n\n\"I'll circle back.\" → Flip a coin.\n\n\"We should think about this more holistically.\" → The slide doesn't work and I need the weekend.\n\nWhich one did I miss?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-08-clickup-laid-off-22-of-its-staff",
+   "date": "2026-07-08",
+   "title": "ClickUp laid off 22% of its staff",
+   "excerpt": "ClickUp laid off 22% of its staff.",
+   "text": "ClickUp laid off 22% of its staff.\n\nThe CEO's message: this is not a cost cut. It's a \"100x org restructure.\"\n\nI've been in consulting long enough to know that when a memo works this hard to tell you what something isn't, that's exactly what it is.\n\n\"100x org\" is carrying the weight of a lot of unanswered questions in that announcement.\n\nThe wildest part? It's a productivity company. They cut 285 people to get more productive. I'm not saying it won't work — I'm just saying the irony is doing a lot of the heavy lifting here too.\n\nWhat's the best euphemism you've heard for a layoff? Genuinely curious — this is a rich genre.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-07-ai-has-been-the-top-cited-reason-for-u-s-job-cuts-for-four-m",
+   "date": "2026-07-07",
+   "title": "AI has been the top cited reason for U.S. job cuts for four months straight now",
+   "excerpt": "AI has been the top cited reason for U.S. job cuts for four months straight now.",
+   "text": "AI has been the top cited reason for U.S. job cuts for four months straight now.\n\nNot a bad quarter. Not a restructuring blip. Four consecutive months, ~23% of all cuts, tech sector up 83% year-on-year.\n\nAt some point \"AI did it\" stops being an explanation and starts being a genre.\n\nWhat's interesting is the framing companies are landing on. It's never \"AI replaced these people.\" It's \"we're reorganising around AI capabilities\" or \"restructuring for the next phase of growth.\" Same outcome, different memo.\n\nI've spent 15 years watching how organisations describe change to the people living through it. The language always runs about six months ahead of the reality — and about two years behind what employees already know.\n\nThe professionals I've seen handle this well aren't the ones who panicked or the ones who ignored it. They're the ones who got genuinely curious about what AI could do in their specific domain — not AI in general, but *their* work — and started building that muscle quietly, before the memo arrived.\n\nThe memo always arrives eventually.\n\nWhat's your read — is \"AI as efficiency driver\" landing as honest in your org, or does it feel like cover for something else?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-07-05-for-years-when-someone-came-to-me-stuck-in-their-career-my-f",
+   "date": "2026-07-05",
+   "title": "For years, when someone came to me stuck in their career, my first instinct was…",
+   "excerpt": "For years, when someone came to me stuck in their career, my first instinct was to ask: \"What do you want to do next?\"",
+   "text": "For years, when someone came to me stuck in their career, my first instinct was to ask: \"What do you want to do next?\"\n\nSounds reasonable. It's not.\n\nMost people who are stuck don't know what they want next — that's precisely why they're stuck. Asking it early just makes them feel more lost, and a little embarrassed about it. Or give an anxious wrong answer.\n\nThe question that actually opens things up is quieter: \"What's been draining you that nobody's asked about?\"\n\nNot goals. Not a five-year plan. Just — what's been quietly grinding you down?\n\nThat one question, in 15 years of these conversations, has unlocked more clarity than any career framework I've ever handed someone.\n\nPeople don't usually need a map. They need someone to notice the weight they've been carrying first.\n\nWhat's a question someone asked you that shifted something?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-29-there-was-a-period-in-my-career-when-i-wore-busyness-like-a",
+   "date": "2026-06-29",
+   "title": "There was a period in my career when I wore busyness like a badge",
+   "excerpt": "There was a period in my career when I wore busyness like a badge.",
+   "text": "There was a period in my career when I wore busyness like a badge.\n\nReplied to emails at 11pm. Took calls on weekends. Skipped lunch because \"the deck needs to go out.\" Told myself this was just the job. That it would ease up. That I was being a team player.\n\nIt didn't ease up. Because I never asked it to.\n\nNo one pulled me aside and said: the calendar will take everything you give it and still ask for more. You have to be the one to say stop.\n\nI figured that out late. Later than I'd like to admit.\n\nThe work was still there Monday morning. It always is. The Sunday evening with my family — that one didn't come back.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-21-the-most-dangerous-career-moves-aren-t-the-risky-ones",
+   "date": "2026-06-21",
+   "title": "The most dangerous career moves aren't the risky ones",
+   "excerpt": "The most dangerous career moves aren't the risky ones.",
+   "text": "The most dangerous career moves aren't the risky ones.\n\nThey're the ones where you never do anything.\n\nI've watched incredibly talented people, myself included 🫡 plateau — not because we lacked ability, but because we stayed in roles where we'd stopped being challenged.\n\nThe work was fine. The pay was decent. The team was nice.\n\nBut nothing was stretching us anymore.\n\nA few signals I've learned to watch for, after years of watching careers up close:\n\n→ You already know how every meeting will go.\n→ Your answers come faster — but your thinking has stopped deepening.\n→ You've stopped being even a little nervous about anything at work.\n→ You're being appreciated for who you were, not who you're becoming.\n\nNone of these are reasons to panic or quit.\n\nBut they are reasons to pause and ask an honest question.\n\nNot \"am I happy?\" — happiness is a poor compass for growth.\n\nThe better question: \"Is this role still making me better?\"\n\nIf the answer is no — even quietly — that's worth sitting with.\n\nGrowth rarely announces itself. But stagnation doesn't either.\n\n---\n\nWhat's one sign you've noticed — in yourself or someone else — that a role has run its course?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-18-the-interview-question-that-trips-up-even-strong-candidates",
+   "date": "2026-06-18",
+   "title": "The interview question that trips up even strong candidates",
+   "excerpt": "The interview question that trips up even strong candidates:",
+   "text": "The interview question that trips up even strong candidates:\n\n\"What would your manager say is your biggest development area?\"\n\nNot \"what's your weakness.\" This one.\n\nMost people freeze. Or pivot to a humble-brag (\"I work too hard\"). Or say something so vague it signals they've never had a real feedback conversation in their life.\n\nHere's what I've noticed after years of watching people prepare for career moves:\n\nThe candidates who answer this well don't have fewer flaws.\nThey just have a healthier relationship with feedback.\n\nA strong answer does three things:\n\n→ Names something real (not a disguised strength)\n→ Shows you've already heard it from someone — and taken it seriously\n→ Describes what you've done about it, even if the work is ongoing\n\nThat last part matters most.\n\nInterviewers aren't looking for perfection.\nThey're looking for self-awareness and coachability.\n\nThe person who says \"my manager has pushed me to delegate more, and here's how I've been working on it\" is infinitely more compelling than the person who says \"I'm a perfectionist.\"\n\nOne more thing — if you genuinely don't know what your manager would say, that's worth sitting with. Not for the interview. For you.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-18-most-people-prepare-for-a-meeting-with-a-senior-leader-by-re",
+   "date": "2026-06-18",
+   "title": "Most people prepare for a meeting with a senior leader by rehearsing answers",
+   "excerpt": "Most people prepare for a meeting with a senior leader by rehearsing answers.",
+   "text": "Most people prepare for a meeting with a senior leader by rehearsing answers.\n\nThe ones who impress them prepare something different entirely.\n\nThey prepare the *decision*.\n\nHere's what I mean.\n\nThe people who earned real trust weren't the ones with the slickest decks or the most data.\n\nThey were the ones who walked in and made it easy to decide.\n\nThey had:\n→ A clear point of view (not \"here are the options\")\n→ A recommendation they were willing to stand behind\n→ The one or two things that could change their view — stated upfront\n→ A sense of what would happen if nothing was decided today\n\nThat's it.\n\nSenior leaders are drowning in complexity. What they're starved of is clarity. When you give them clarity, you don't just solve the problem in the room.\n\nYou become the person they want in the room for the next hard problem.\n\nThe shift from \"presenting information\" to \"owning a recommendation\" is one of the biggest edges I posses — and almost nobody explicitly teaches it.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-17-the-most-dangerous-feedback-gap-isn-t-at-the-bottom-of-the-o",
+   "date": "2026-06-17",
+   "title": "The most dangerous feedback gap isn't at the bottom of the org chart",
+   "excerpt": "The most dangerous feedback gap isn't at the bottom of the org chart.",
+   "text": "The most dangerous feedback gap isn't at the bottom of the org chart.\n\nIt's at the top.\n\nHigh performers get promoted. They get praised. They get more responsibility.\n\nWhat they rarely get — the honest, uncomfortable feedback that everyone lower down receives without asking.\n\nI've watched this play out dozens of times over 15 years. A sharp, capable professional climbs fast, and somewhere along the way the candid voices go quiet. Peers assume they know. Managers don't want to slow them down. Direct reports are too junior to push back.\n\nSo the high performer develops blind spots in silence.\n\nThe irony: the people who need the most honest input are often getting the least of it.\n\nA few things I've seen help:\n\n→ Seek out the one colleague who isn't impressed by your title and actually ask them.\n→ After a tough project, ask specifically: \"What would you do differently if you were me?\" Not \"how did I do?\"\n→ Watch for the moment people stop disagreeing with you in meetings. That's not agreement. That's distance.\n\nThe skills that get you to senior levels aren't always the ones that keep you growing there.\n\nWhat's the most useful piece of honest feedback you've ever received — and how did it come to you?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-16-most-career-pivots-don-t-fail-because-of-a-skills-gap",
+   "date": "2026-06-16",
+   "title": "Most career pivots don't fail because of a skills gap",
+   "excerpt": "Most career pivots don't fail because of a skills gap.",
+   "text": "Most career pivots don't fail because of a skills gap.\n\nThey fail because of a positioning gap.\n\nI've seen this play out dozens of times over 18 years of mentoring people through transitions.\n\nSomeone with genuinely strong, transferable experience can't get traction in a new direction — not because they lack ability, but because their story is still written for the role they're leaving.\n\nRecruiters and hiring managers are pattern-matchers under time pressure.\n\nIf your LinkedIn, your resume, and your 60-second intro all scream \"current industry,\" they'll sort you back into that bucket — even if you'd thrive elsewhere.\n\nWhat actually helps:\n\n→ Lead with the *outcome* you deliver, not the context you've delivered it in.\n\n→ Find the language your target industry uses for what you already do — and use it.\n\n→ Seek one visible proof point in the new direction before you need it (a project, a peer's endorsement, a piece of writing).\n\nThe goal isn't to hide where you've been.\nIt's to make where you're headed feel obvious.\n\nThe pivot itself is rarely the hard part.\nThe re-narration is.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-15-most-mid-career-professionals-think-their-next-big-opportuni",
+   "date": "2026-06-15",
+   "title": "Most mid-career professionals think their next big opportunity will come from…",
+   "excerpt": "Most mid-career professionals think their next big opportunity will come from working harder.",
+   "text": "Most mid-career professionals think their next big opportunity will come from working harder.\n\nIt won't.\n\nIt'll come from the right people knowing what you're capable of — before a role opens up.\n\nThat's the visibility trap: you keep your head down, do excellent work, and wait for someone to notice.\n\nBut notice what, exactly? If you're not making your thinking visible, your impact readable, your point of view known — you're invisible by default.\n\nThe person who gets the call is rarely the most technically qualified.\nIt's the one whose name surfaces naturally when the conversation starts.\n\nAnd names don't surface by accident.\n\nThey surface because that person shared a sharp take in a meeting.\nAsked a question that reframed the problem.\nSent a short note connecting two ideas.\nWrote something their network remembered.\n\nNone of this is self-promotion. It's intellectual generosity.\n\nYou're not saying \"look at me.\"\nYou're saying \"here's something useful I've been thinking about.\"\n\nThe shift is subtle. The compounding effect is enormous.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-14-the-most-useful-thing-i-ve-learned-to-ask-someone-who-comes",
+   "date": "2026-06-14",
+   "title": "The most useful thing I've learned to ask someone who comes to me for advice",
+   "excerpt": "The most useful thing I've learned to ask someone who comes to me for advice:",
+   "text": "The most useful thing I've learned to ask someone who comes to me for advice:\n\n\"What do you actually want — or what do you think you should want?\"\n\nMost people haven't separated the two. When they do, the conversation changes completely. Sometimes the problem they came in with isn't the real problem at all.\n\nAfter 18 years of these conversations, that gap — between what someone genuinely wants and what they think they're supposed to want — is where almost everything important is hiding.\n\nWhat made you realise the difference in your own life?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-13-the-fastest-way-to-lose-a-senior-stakeholder-s-trust-isn-t-i",
+   "date": "2026-06-13",
+   "title": "The fastest way to lose a senior stakeholder's trust isn't incompetence",
+   "excerpt": "The fastest way to lose a senior stakeholder's trust isn't incompetence.",
+   "text": "The fastest way to lose a senior stakeholder's trust isn't incompetence.\n\nIt's surprises. Senior leaders aren't expecting perfection.\nThey're expecting to never be blindsided.\n\nThe professionals I've seen build the most durable trust do one thing well:\n\nThey share bad news early, plainly, and with a point of view on what to do next.\n\nNot a panic. Not a disclaimer-filled email. Just: \"Here's what I'm seeing. Here's what I think it means. Here's what I'd recommend.\"\n\nThat's it. That's the whole skill.\n\nThe instinct to protect yourself by staying quiet is completely understandable.\nIt's also the thing most likely to cost you the relationship. I've had to learn this one the hard way, more than once 🤣",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-13-most-people-write-their-resume-to-show-everything-they-ve-do",
+   "date": "2026-06-13",
+   "title": "Most people write their resume to show everything they've done",
+   "excerpt": "Most people write their resume to show everything they've done.",
+   "text": "Most people write their resume to show everything they've done.\n\nThe right way is to show exactly what's relevant for this role.\n\nThat sounds obvious. It almost never happens. 🥲 \n\nThe senior professional who applies for a role they're excited about — but writes a resume that accidentally screams \"I'm too senior for this.\" They list every title, every responsibility, every tool. They're thorough. They're also invisible.\n\nThe hiring manager scans it and thinks: overqualified, expensive, won't stay. None of that is true. But the resume made the argument for them. The fix isn't dumbing anything down. It's getting precise about what you're solving for.\n\nAsk yourself: what is the actual problem this team is trying to solve in the next 12 months? Then let your resume speak directly to that — in their language, not yours.\n\nYour full career is your credibility. The resume is just your argument for why you're the right person for this specific problem. Those are two different documents. Most people only write one.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-11-nobody-warned-me-about-this-when-i-was-starting-out",
+   "date": "2026-06-11",
+   "title": "Nobody warned me about this when I was starting out",
+   "excerpt": "Nobody warned me about this when I was starting out.",
+   "text": "Nobody warned me about this when I was starting out.\n\nThe skills that help you grow in your first five years are not the skills that help you grow in the next ten. My problem was - I had developed leadership skills, delegation skills, mentoring skills almost a decade before average expectation. \n\nThis meant the system was expecting a soldier and I was tuned to behave like a general. I stopped growing (in the social sense) - I of course was learning a lot more valuable things because of this dissonance.\n\nSome pointers - \n\nEarly career rewards:\n→ Being the smartest person in the room\n→ Having all the answers\n→ Working harder than everyone else\n\nMid-to-senior career rewards something different entirely:\n→ Making the room smarter\n→ Asking the right questions\n→ Knowing which problems are worth solving at all\n\nThe professionals who make the leap cleanly tend to have one thing in common: someone honest in their circle who told them what they couldn't see themselves.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-09-wix-just-reported-14-revenue-growth-and-laid-off-1-000-peopl",
+   "date": "2026-06-09",
+   "title": "Wix just reported 14% revenue growth — and laid off 1,000 people in the same…",
+   "excerpt": "Wix just reported 14% revenue growth — and laid off 1,000 people in the same breath. That's not a turnaround story. That's a signal.",
+   "text": "Wix just reported 14% revenue growth — and laid off 1,000 people in the same breath. That's not a turnaround story. That's a signal.\n\nFor a long time, the unspoken deal was: if the company's doing well, your job is safe. Revenue up meant you were okay.\n\nThat deal is quietly being torn up right now — across tech, across industries. Growth and headcount are being decoupled, and most people haven't quite processed what that means for how they think about job security.\n\nThe number to watch isn't revenue anymore. It's whether your role is or will be in the part of the business they're *expanding* — or the part they've decided a smaller, AI-assisted team can run. Worth asking yourself that question before someone else answers it for you.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-07-to-my-shock-i-recently-realized-i-ve-been-mentoring-people-f",
+   "date": "2026-06-07",
+   "title": "To my shock - I recently realized, I've been mentoring people for 18 years -…",
+   "excerpt": "To my shock - I recently realized, I've been mentoring people for 18 years - give or take. Even in early teens I held strong intention to identify situations where people needed hand-holding. The blabber-bot that I am never held back from s",
+   "text": "To my shock - I recently realized, I've been mentoring people for 18 years - give or take. Even in early teens I held strong intention to identify situations where people needed hand-holding. The blabber-bot that I am never held back from sharing few suggestions to help these people. \n\nAfter all these years, I've noticed one key question does more work than almost any advice - and it's not \"what do you want to do next?\" It's: **\"What are you tolerating or ignoring right now?\"**\n\nMost people I talk to are so focused on where they want to go that they haven't named what's quietly draining them where they are.\n\nThis forces people to put efforts on an area, rather not put efforts on an area that actually matters. These things may not feel urgent enough to act on, Until they've festered for few years. And then they break. \n\nThe approach works very well - it bypasses ambition, goes straight to friction. And solving friction is oddly relieving, and leads to clarity.\n\nThis kind of clartiy reveals what you actually value. It tells youto stop quietly negotiating away on things that matter. And if lucky, it builds conviction that the ambition you had is easier now.\n\nWe don't always have answers when people bring these things to conversations.\nBut reflecting, naming them can lead to real breakthrough — not your advice necessarily.",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2026-06-04-most-mentorship-advice-sounds-like-this-find-someone-success",
+   "date": "2026-06-04",
+   "title": "Most mentorship advice sounds like this: \"Find someone successful and ask them…",
+   "excerpt": "Most mentorship advice sounds like this: \"Find someone successful and ask them for coffee.\"",
+   "text": "Most mentorship advice sounds like this: \"Find someone successful and ask them for coffee.\"\n\nThat's not mentorship. That's networking with extra steps.\n\nAfter 18 years of mentoring people through career moves, here's what I've seen actually work:\n\n**The mentor's job is not to have the answers.**\nIt's to ask the questions the mentee hasn't asked themselves yet.\n\nThe most useful things I've ever shared with someone arent advice.\nIt's to make them sit down and really think about how to go about to approach a situation. People know more than they think they do. They're just too close to the problem to see it clearly.\n\nGood mentorship creates distance. Distance creates clarity. A few things I try to do consistently:\n\n→ Listen for what's *not* being said\n→ Reflect back, not the fix directly\n→ I avoid solving what they can solve themselves\n\nThe mentees who grow fastest aren't the ones who got the best advice.\nThey're the ones who learned to think more rigorously about their own situation.\n\nA mentor's highest-value move is becoming unnecessary. \n\nWhat's the most useful thing a mentor ever did for you — and was it advice, or something else?",
+   "reading_minutes": 1
+  },
+  {
+   "slug": "2025-09-21-in-one-evening-the-nature-of-the-fee-itself-got-changed-givi",
+   "date": "2025-09-21",
+   "title": "In one evening, the nature of the fee itself got changed, giving respite to…",
+   "excerpt": "In one evening, the nature of the fee itself got changed, giving respite to millions of Indian families.",
+   "text": "In one evening, the nature of the fee itself got changed, giving respite to millions of Indian families. \n\nBut look at the first and second order consequences that are possible -\n\nPlanned returns to India - \n- asset liquidation and transfer to India\n- short-term real estate and ancillary uptick?\n- more angel cheques? \n- more engineer turned farmer stories? \n- premium healthcare, schooling and automobile growth\n\nForced stay in US -\n- more civil unrest in US\n- employee-employer relation erode (maybe legal battles as well)\n- more mental stress levels\n- inability to visit India (parents, assets, friends, companies) - rise of concierge services? \n\nDip in new arrivals to US -\n- several universities go empty \n- demand supply gap in US for skilled folks across services, healthcare and informal sectors\n- will eat into quality, margins of many industries\n- students will look for education and opportunities in India, UK, Australia, Canada\n- much higher competition in Indian market, growth in career related industries\n\nI didn't go into third order, but tempted to. Generational change up ahead!",
+   "reading_minutes": 1
+  }
+ ]
+}
